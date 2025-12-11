@@ -1,1 +1,1 @@
-Welcome to the Mind-the-Tube wiki!
+欢迎来到 Tube Wiki！
